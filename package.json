@@ -1,0 +1,34 @@
+{
+  "name": "driveease",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "axios": "latest",
+    "date-fns": "latest",
+    "framer-motion": "latest",
+    "html2canvas": "latest",
+    "jspdf": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-hook-form": "latest",
+    "react-hot-toast": "latest",
+    "react-router-dom": "latest",
+    "tailwindcss": "^3.4.17",
+    "zod": "latest",
+    "@hookform/resolvers": "latest",
+    "zustand": "latest"
+  },
+  "devDependencies": {
+    "autoprefixer": "latest",
+    "postcss": "latest",
+    "vite": "latest"
+  }
+}
